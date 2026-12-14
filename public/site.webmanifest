@@ -1,0 +1,9 @@
+{
+  "name": "Naren M K",
+  "short_name": "NMK",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080D19",
+  "theme_color": "#080D19",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
